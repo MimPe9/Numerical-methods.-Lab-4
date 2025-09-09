@@ -1,0 +1,4 @@
+D:\source\repos\C++\3 курс\Численные методы\Лабораторная4(Сплайны)\Лабораторная4(Сплайны)\x64\Debug\Лабораторная4(Сплайны).vcxproj.AssemblyReference.cache
+D:\source\repos\C++\3 курс\Численные методы\Лабораторная4(Сплайны)\Лабораторная4(Сплайны)\x64\Debug\Лабораторная4(Сплайны).vcxproj.SuggestedBindingRedirects.cache
+D:\source\repos\C++\3 курс\Численные методы\Лабораторная4(Сплайны)\Лабораторная4(Сплайны)\x64\Debug\Лабораторная4Сплайны.MyForm.resources
+D:\source\repos\C++\3 курс\Численные методы\Лабораторная4(Сплайны)\Лабораторная4(Сплайны)\x64\Debug\Лабораторная4(Сплайны).vcxproj.GenerateResource.cache
